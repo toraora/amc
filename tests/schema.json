@@ -1,0 +1,72 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AMC Test",
+  "description": "Schema for AMC practice test data files",
+  "type": "object",
+  "required": ["id", "title", "type", "year", "variant", "timeLimit", "problems"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique identifier, e.g. \"amc10-2024a\""
+    },
+    "title": {
+      "type": "string",
+      "description": "Display title, e.g. \"2024 AMC 10A\""
+    },
+    "type": {
+      "type": "string",
+      "enum": ["amc8", "amc10", "amc12"],
+      "description": "Test type. Determines scoring: amc8 = 1 per correct (max 25), amc10/amc12 = 6 per correct, -1.5 per wrong (max 150)"
+    },
+    "year": {
+      "type": "integer"
+    },
+    "variant": {
+      "type": "string",
+      "description": "Variant letter, e.g. \"A\" or \"B\""
+    },
+    "timeLimit": {
+      "type": "integer",
+      "description": "Time limit in minutes. AMC 8 = 40, AMC 10/12 = 75"
+    },
+    "problems": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/problem"
+      }
+    }
+  },
+  "$defs": {
+    "problem": {
+      "type": "object",
+      "required": ["number", "statement", "choices", "answer"],
+      "properties": {
+        "number": {
+          "type": "integer",
+          "description": "1-indexed problem number"
+        },
+        "statement": {
+          "type": "string",
+          "description": "Problem text. May contain LaTeX delimited by $...$ (inline) or $$...$$ (display). Backslashes must be escaped in JSON (e.g. \"$\\\\frac{1}{2}$\")."
+        },
+        "choices": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 5,
+          "maxItems": 5,
+          "description": "Five answer choices mapped to A–E. May contain LaTeX."
+        },
+        "answer": {
+          "type": "string",
+          "enum": ["A", "B", "C", "D", "E"],
+          "description": "Correct answer letter"
+        },
+        "image": {
+          "type": ["string", "null"],
+          "default": null,
+          "description": "Optional relative path to an image file, e.g. \"images/amc10-2024a-p5.png\". Resolved relative to /tests/."
+        }
+      }
+    }
+  }
+}

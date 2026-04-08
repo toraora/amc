@@ -1,0 +1,31 @@
+{
+  "id": "amc8-2024",
+  "title": "2024 AMC 8",
+  "type": "amc8",
+  "year": 2024,
+  "variant": "A",
+  "timeLimit": 40,
+  "problems": [
+    {
+      "number": 1,
+      "statement": "What is $2 + 2 \\times 3$?",
+      "choices": ["$6$", "$8$", "$10$", "$12$", "$14$"],
+      "answer": "B",
+      "image": null
+    },
+    {
+      "number": 2,
+      "statement": "A square has a perimeter of $20$ cm. What is its area in square centimeters?",
+      "choices": ["$16$", "$20$", "$25$", "$30$", "$36$"],
+      "answer": "C",
+      "image": null
+    },
+    {
+      "number": 3,
+      "statement": "What is the largest prime number less than $30$?",
+      "choices": ["$23$", "$27$", "$28$", "$29$", "$31$"],
+      "answer": "D",
+      "image": null
+    }
+  ]
+}

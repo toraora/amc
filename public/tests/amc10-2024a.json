@@ -1,0 +1,45 @@
+{
+  "id": "amc10-2024a",
+  "title": "2024 AMC 10A",
+  "type": "amc10",
+  "year": 2024,
+  "variant": "A",
+  "timeLimit": 75,
+  "problems": [
+    {
+      "number": 1,
+      "statement": "What is the value of $7 \\times 24 + 7 \\times 3$?",
+      "choices": ["$186$", "$189$", "$192$", "$195$", "$198$"],
+      "answer": "B",
+      "image": null
+    },
+    {
+      "number": 2,
+      "statement": "A rectangular garden has a length that is 3 times its width. If the perimeter is $48$ meters, what is the area in square meters?",
+      "choices": ["$72$", "$96$", "$108$", "$120$", "$144$"],
+      "answer": "C",
+      "image": null
+    },
+    {
+      "number": 3,
+      "statement": "What is the sum of all integer values of $x$ such that $|x - 3| \\leq 5$?",
+      "choices": ["$22$", "$27$", "$30$", "$33$", "$38$"],
+      "answer": "D",
+      "image": null
+    },
+    {
+      "number": 4,
+      "statement": "If $f(x) = 2x + 1$, what is $f(f(3))$?",
+      "choices": ["$11$", "$13$", "$15$", "$17$", "$19$"],
+      "answer": "C",
+      "image": null
+    },
+    {
+      "number": 5,
+      "statement": "How many positive integers less than $100$ are divisible by $3$ but not by $5$?",
+      "choices": ["$24$", "$26$", "$27$", "$30$", "$33$"],
+      "answer": "C",
+      "image": null
+    }
+  ]
+}
